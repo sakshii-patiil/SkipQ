@@ -1,0 +1,13 @@
+{
+  "name": "skipq-distributor-api-tests",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Automated API suite for the SkipQ Distributor API sandbox (QA take-home, Task 2).",
+  "scripts": {
+    "test": "playwright test"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.47.0",
+    "dotenv": "^16.4.5"
+  }
+}
